@@ -1,0 +1,8 @@
+NEXT_PUBLIC_BASE_URL="http://localhost:3000"
+NEXT_PUBLIC_HIGH_LEVEL_CLIENT_ID="your_ghl_client_id"
+HIGH_LEVEL_SECRET="your_ghl_client_secret"
+NEXT_PUBLIC_GOOGLE_CLIENT_ID="your_google_client_id"
+GOOGLE_SECRET="your_google_client_secret"
+DATABASE_URL="postgresql://user:password@localhost:5432/mydb?schema=public"
+PROXY_KEY="your_proxy_key"
+
